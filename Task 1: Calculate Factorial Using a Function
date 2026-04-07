@@ -1,0 +1,15 @@
+# Task 1
+
+def factorial(n):
+    i = 1
+    fact = 1
+    while i <= n:
+        fact = fact * i
+        i = i + 1
+    return fact
+
+n = int(input("Enter a number: "))
+
+result = factorial(n)
+
+print("Factorial of", n, "is:", result)
